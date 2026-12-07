@@ -1,0 +1,6 @@
+Gemfile.lock
+pkg/
+*.gem
+sentinel-reports/
+test/tmp/
+.DS_Store
